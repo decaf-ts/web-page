@@ -1,15 +1,9 @@
 [
   {
     "id": "index",
-    "description": "Home -- hero, module marquee and CTA",
+    "description": "Home -- hero, feature highlights and CTA",
     "mode": "normal",
     "file": "normal/index.png"
-  },
-  {
-    "id": "modules",
-    "description": "Modules -- browsable module grid",
-    "mode": "normal",
-    "file": "normal/modules.png"
   },
   {
     "id": "features",
@@ -18,46 +12,64 @@
     "file": "normal/features.png"
   },
   {
-    "id": "tutorials",
-    "description": "Tutorials -- guided tutorial list",
+    "id": "modules",
+    "description": "Modules -- browsable module grid",
     "mode": "normal",
-    "file": "normal/tutorials.png"
+    "file": "normal/modules.png"
   },
   {
-    "id": "examples",
-    "description": "Examples -- code examples list",
+    "id": "integrations",
+    "description": "Integrations -- grounded @decaf-ts/integrations catalogue",
     "mode": "normal",
-    "file": "normal/examples.png"
+    "file": "normal/integrations.png"
+  },
+  {
+    "id": "module-detail",
+    "description": "Module detail (utils) -- module overview and API surface",
+    "mode": "normal",
+    "file": "normal/module-detail.png"
+  },
+  {
+    "id": "module-detail-not-found",
+    "description": "Module detail -- unknown module renders the not-found state",
+    "mode": "normal",
+    "file": "normal/module-detail-not-found.png"
+  },
+  {
+    "id": "plugins",
+    "description": "Plugins -- plugin package catalogue",
+    "mode": "normal",
+    "file": "normal/plugins.png"
   },
   {
     "id": "documentation",
-    "description": "Documentation hub -- round-2 documentation landing page",
+    "description": "Documentation hub -- module documentation index",
     "mode": "normal",
     "file": "normal/documentation.png"
   },
   {
     "id": "showcase",
-    "description": "Showcase -- round-2 highlights grid",
+    "description": "Showcase -- highlights grid and live demos",
     "mode": "normal",
     "file": "normal/showcase.png"
   },
   {
-    "id": "showcase-detail",
-    "description": "Showcase detail (extensible-decoration) -- highlight with live demo and code",
+    "id": "user-stories",
+    "description": "User stories -- testimonials from Decaf teams",
     "mode": "normal",
-    "file": "normal/showcase-detail.png"
+    "file": "normal/user-stories.png"
   },
   {
-    "id": "showcase-detail-not-found",
-    "description": "Showcase detail -- unknown id renders the not-found state",
+    "id": "license",
+    "description": "License & access -- licensing and pricing",
     "mode": "normal",
-    "file": "normal/showcase-detail-not-found.png"
+    "file": "normal/license.png"
   },
   {
-    "id": "apps",
-    "description": "Apps -- round-2 apps built with Decaf",
+    "id": "enterprise",
+    "description": "Enterprise -- commercial offering",
     "mode": "normal",
-    "file": "normal/apps.png"
+    "file": "normal/enterprise.png"
   },
   {
     "id": "news",
@@ -72,9 +84,27 @@
     "file": "normal/community.png"
   },
   {
-    "id": "locale-menu",
-    "description": "Navigation locale menu -- open language popup",
+    "id": "apps",
+    "description": "Apps -- apps built with Decaf",
     "mode": "normal",
-    "file": "normal/locale-menu.png"
+    "file": "normal/apps.png"
+  },
+  {
+    "id": "faq",
+    "description": "FAQ -- frequently asked questions",
+    "mode": "normal",
+    "file": "normal/faq.png"
+  },
+  {
+    "id": "not-found",
+    "description": "Wildcard 404 -- unmatched route renders the not-found page",
+    "mode": "normal",
+    "file": "normal/not-found.png"
+  },
+  {
+    "id": "locale-toggle",
+    "description": "Navigation EN/PT language toggle -- PT active",
+    "mode": "normal",
+    "file": "normal/locale-toggle.png"
   }
 ]

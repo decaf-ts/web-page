@@ -239,7 +239,7 @@ The simplest way to support the project is to contribute, report issues and star
 
 ## License
 
-Released under the [MIT License](./LICENSE.md).
+This project is licensed under the [Mozilla Public License 2.0 (MPL-2.0)](./LICENSE.md).
 
 By developers, for developers...
 

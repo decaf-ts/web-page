@@ -99,7 +99,7 @@
     "ui"
   ],
   "author": "Tiago Venceslau",
-  "license": "MIT",
+  "license": "MPL-2.0",
   "bugs": {
     "url": "https://github.com/decaf-ts/ts-workspace/issues"
   },

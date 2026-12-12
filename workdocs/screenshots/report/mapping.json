@@ -1,1129 +1,257 @@
 [
   {
     "id": "index",
-    "description": "Home -- hero, module marquee and CTA",
+    "description": "Home -- hero, feature highlights and CTA",
     "mode": "report",
     "file": "report/index.png",
     "numbering": [
       {
         "number": 1,
-        "key": "nav.modules"
+        "key": "hero.eyebrow"
       },
       {
         "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
-        "key": "banner.latest_news"
-      },
-      {
-        "number": 9,
         "key": "hero.title"
       },
       {
-        "number": 10,
+        "number": 3,
         "key": "hero.subtitle"
       },
       {
-        "number": 11,
-        "key": "hero.cta.explore_modules"
-      },
-      {
-        "number": 12,
-        "key": "hero.cta.documentation"
-      },
-      {
-        "number": 13,
-        "key": "hero.preview_label"
-      },
-      {
-        "number": 14,
-        "key": "logo_cloud.title"
-      },
-      {
-        "number": 15,
-        "key": "logo_cloud.description"
-      },
-      {
-        "number": 16,
-        "key": "features.kicker"
-      },
-      {
-        "number": 17,
-        "key": "features.title"
-      },
-      {
-        "number": 18,
-        "key": "features.description"
-      },
-      {
-        "number": 19,
-        "key": "cta2.title"
-      },
-      {
-        "number": 20,
-        "key": "cta2.description"
-      },
-      {
-        "number": 21,
-        "key": "cta2.get_started"
-      },
-      {
-        "number": 22,
-        "key": "cta2.see_docs"
-      },
-      {
-        "number": 23,
-        "key": "showcase.kicker"
-      },
-      {
-        "number": 24,
-        "key": "showcase.title"
-      },
-      {
-        "number": 25,
-        "key": "showcase.subtitle"
-      },
-      {
-        "number": 26,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 27,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 28,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 29,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 30,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 31,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 32,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 33,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 34,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 35,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 36,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 37,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 38,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 39,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 40,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 41,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 42,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 43,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 44,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 45,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 46,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 47,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 48,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 49,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 50,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 51,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 52,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 53,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 54,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 55,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 56,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 57,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 58,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 59,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 60,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 61,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 62,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 63,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 64,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 65,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 66,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 67,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 68,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 69,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 70,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 71,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 72,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 73,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 74,
-        "key": "showcase.see_how"
-      },
-      {
-        "number": 75,
-        "key": "apps.kicker"
-      },
-      {
-        "number": 76,
-        "key": "apps.title"
-      },
-      {
-        "number": 77,
-        "key": "apps.subtitle"
-      },
-      {
-        "number": 78,
-        "key": "apps.built_with"
-      },
-      {
-        "number": 79,
-        "key": "apps.visit"
-      },
-      {
-        "number": 80,
-        "key": "apps.view_code"
-      },
-      {
-        "number": 81,
-        "key": "apps.built_with"
-      },
-      {
-        "number": 82,
-        "key": "apps.view_code"
-      },
-      {
-        "number": 83,
-        "key": "faq.kicker"
-      },
-      {
-        "number": 84,
-        "key": "faq.title"
-      },
-      {
-        "number": 85,
-        "key": "faq.description"
-      },
-      {
-        "number": 86,
-        "key": "footer.description"
-      },
-      {
-        "number": 87,
-        "key": "footer.col.product"
-      },
-      {
-        "number": 88,
-        "key": "footer.product.documentation"
-      },
-      {
-        "number": 89,
-        "key": "footer.product.api"
-      },
-      {
-        "number": 90,
-        "key": "footer.product.blog"
-      },
-      {
-        "number": 91,
-        "key": "footer.product.support"
-      },
-      {
-        "number": 92,
-        "key": "footer.col.contact"
-      },
-      {
-        "number": 93,
-        "key": "footer.contact.email"
-      },
-      {
-        "number": 94,
-        "key": "footer.contact.chat"
-      },
-      {
-        "number": 95,
-        "key": "footer.contact.feedback"
-      },
-      {
-        "number": 96,
-        "key": "footer.contact.help"
-      },
-      {
-        "number": 97,
-        "key": "footer.col.legal"
-      },
-      {
-        "number": 98,
-        "key": "footer.legal.terms"
-      },
-      {
-        "number": 99,
-        "key": "footer.legal.privacy"
-      },
-      {
-        "number": 100,
-        "key": "footer.legal.cookie"
-      },
-      {
-        "number": 101,
-        "key": "footer.legal.gdpr"
-      },
-      {
-        "number": 102,
-        "key": "footer.copyright"
-      }
-    ]
-  },
-  {
-    "id": "modules",
-    "description": "Modules -- browsable module grid",
-    "mode": "report",
-    "file": "report/modules.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "nav.modules"
-      },
-      {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
         "number": 4,
-        "key": "nav.showcase"
+        "key": "hero.primary_cta"
       },
       {
         "number": 5,
-        "key": "nav.apps"
+        "key": "hero.secondary_cta"
       },
       {
         "number": 6,
-        "key": "nav.community"
+        "key": "hero.proof"
       },
       {
         "number": 7,
-        "key": "cta.get_started"
+        "key": "value.kicker"
       },
       {
         "number": 8,
-        "key": "modules.title"
+        "key": "value.title"
       },
       {
         "number": 9,
-        "key": "modules.subtitle"
+        "key": "value.description"
       },
       {
         "number": 10,
-        "key": "modules.kicker"
+        "key": "value.portability_title"
       },
       {
         "number": 11,
-        "key": "modules.see_examples"
+        "key": "value.portability_description"
       },
       {
         "number": 12,
-        "key": "modules.see_tutorials"
+        "key": "modules.kicker"
       },
       {
         "number": 13,
-        "key": "modules.demo_icon"
+        "key": "modules.title"
       },
       {
         "number": 14,
-        "key": "modules.demo_label"
+        "key": "modules.read_more"
       },
       {
         "number": 15,
-        "key": "modules.demo_icon"
+        "key": "modules.view_repo"
       },
       {
         "number": 16,
-        "key": "modules.demo_label"
+        "key": "modules.read_more"
       },
       {
         "number": 17,
-        "key": "modules.kicker"
+        "key": "modules.view_repo"
       },
       {
         "number": 18,
-        "key": "modules.see_examples"
+        "key": "modules.read_more"
       },
       {
         "number": 19,
-        "key": "modules.see_tutorials"
+        "key": "modules.view_repo"
       },
       {
         "number": 20,
-        "key": "modules.kicker"
+        "key": "showcase.kicker"
       },
       {
         "number": 21,
-        "key": "modules.see_examples"
+        "key": "showcase.title"
       },
       {
         "number": 22,
-        "key": "modules.see_tutorials"
+        "key": "showcase.subtitle"
       },
       {
         "number": 23,
-        "key": "modules.demo_icon"
+        "key": "showcase.see_how"
       },
       {
         "number": 24,
-        "key": "modules.demo_label"
+        "key": "free_paid.kicker"
       },
       {
         "number": 25,
-        "key": "modules.demo_icon"
+        "key": "free_paid.title"
       },
       {
         "number": 26,
-        "key": "modules.demo_label"
+        "key": "free_paid.description"
       },
       {
         "number": 27,
-        "key": "modules.kicker"
+        "key": "free_paid.free_label"
       },
       {
         "number": 28,
-        "key": "modules.see_examples"
+        "key": "free_paid.free_title"
       },
       {
         "number": 29,
-        "key": "modules.see_tutorials"
+        "key": "free_paid.free_description"
       },
       {
         "number": 30,
-        "key": "modules.kicker"
+        "key": "free_paid.ai_label"
       },
       {
         "number": 31,
-        "key": "modules.see_examples"
+        "key": "free_paid.ai_title"
       },
       {
         "number": 32,
-        "key": "modules.see_tutorials"
+        "key": "free_paid.ai_description"
       },
       {
         "number": 33,
-        "key": "modules.demo_icon"
+        "key": "faq.kicker"
       },
       {
         "number": 34,
-        "key": "modules.demo_label"
+        "key": "faq.title"
       },
       {
         "number": 35,
-        "key": "modules.demo_icon"
+        "key": "faq.description"
       },
       {
         "number": 36,
-        "key": "modules.demo_label"
+        "key": "hero.title"
       },
       {
         "number": 37,
-        "key": "modules.kicker"
+        "key": "cta.start_building"
       },
       {
         "number": 38,
-        "key": "modules.see_examples"
+        "key": "cta.explore_modules"
       },
       {
         "number": 39,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 40,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 41,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 42,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 43,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 44,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 45,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 46,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 47,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 48,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 49,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 50,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 51,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 52,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 53,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 54,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 55,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 56,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 57,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 58,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 59,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 60,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 61,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 62,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 63,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 64,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 65,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 66,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 67,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 68,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 69,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 70,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 71,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 72,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 73,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 74,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 75,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 76,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 77,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 78,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 79,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 80,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 81,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 82,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 83,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 84,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 85,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 86,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 87,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 88,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 89,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 90,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 91,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 92,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 93,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 94,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 95,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 96,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 97,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 98,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 99,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 100,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 101,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 102,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 103,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 104,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 105,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 106,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 107,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 108,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 109,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 110,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 111,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 112,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 113,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 114,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 115,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 116,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 117,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 118,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 119,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 120,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 121,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 122,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 123,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 124,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 125,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 126,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 127,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 128,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 129,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 130,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 131,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 132,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 133,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 134,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 135,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 136,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 137,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 138,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 139,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 140,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 141,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 142,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 143,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 144,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 145,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 146,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 147,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 148,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 149,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 150,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 151,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 152,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 153,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 154,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 155,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 156,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 157,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 158,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 159,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 160,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 161,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 162,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 163,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 164,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 165,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 166,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 167,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 168,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 169,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 170,
-        "key": "modules.kicker"
-      },
-      {
-        "number": 171,
-        "key": "modules.see_examples"
-      },
-      {
-        "number": 172,
-        "key": "modules.see_tutorials"
-      },
-      {
-        "number": 173,
-        "key": "modules.demo_icon"
-      },
-      {
-        "number": 174,
-        "key": "modules.demo_label"
-      },
-      {
-        "number": 175,
         "key": "footer.description"
       },
       {
-        "number": 176,
+        "number": 40,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 41,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 42,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 43,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 44,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 45,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 46,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 47,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 48,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 49,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 50,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 51,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 52,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 53,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 54,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 55,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 56,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 57,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 58,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 59,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 60,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 61,
         "key": "footer.copyright"
+      },
+      {
+        "number": 62,
+        "key": "footer.slogan_label"
       }
     ]
   },
@@ -1135,303 +263,2439 @@
     "numbering": [
       {
         "number": 1,
-        "key": "nav.modules"
+        "key": "positioning.category"
       },
       {
         "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
         "key": "features.title"
       },
       {
-        "number": 9,
+        "number": 3,
         "key": "features.description"
       },
       {
+        "number": 4,
+        "key": "features.vertical.title"
+      },
+      {
+        "number": 5,
+        "key": "features.vertical.description"
+      },
+      {
+        "number": 6,
+        "key": "features.horizontal.title"
+      },
+      {
+        "number": 7,
+        "key": "features.horizontal.description"
+      },
+      {
+        "number": 8,
+        "key": "features.portability.title"
+      },
+      {
+        "number": 9,
+        "key": "features.portability.description"
+      },
+      {
         "number": 10,
-        "key": "modules.read_more"
+        "key": "personas.kicker"
       },
       {
         "number": 11,
-        "key": "modules.see_examples"
+        "key": "personas.title"
       },
       {
         "number": 12,
-        "key": "modules.read_more"
+        "key": "personas.description"
       },
       {
         "number": 13,
-        "key": "modules.see_examples"
+        "key": "personas.developers.title"
       },
       {
         "number": 14,
-        "key": "modules.read_more"
+        "key": "personas.developers.description"
       },
       {
         "number": 15,
-        "key": "modules.see_examples"
+        "key": "personas.tech_leads.title"
       },
       {
         "number": 16,
-        "key": "modules.read_more"
+        "key": "personas.tech_leads.description"
       },
       {
         "number": 17,
-        "key": "modules.see_examples"
+        "key": "personas.enterprise.title"
       },
       {
         "number": 18,
-        "key": "modules.read_more"
+        "key": "personas.enterprise.description"
       },
       {
         "number": 19,
-        "key": "modules.see_examples"
+        "key": "personas.security.title"
       },
       {
         "number": 20,
-        "key": "modules.read_more"
+        "key": "personas.security.description"
       },
       {
         "number": 21,
-        "key": "modules.see_examples"
+        "key": "features.escape_title"
       },
       {
         "number": 22,
-        "key": "modules.read_more"
+        "key": "features.escape_description"
       },
       {
         "number": 23,
-        "key": "modules.see_examples"
+        "key": "cta.explore_modules"
       },
       {
         "number": 24,
-        "key": "modules.read_more"
+        "key": "cta.see_docs"
       },
       {
         "number": 25,
-        "key": "modules.see_examples"
+        "key": "positioning.thesis"
       },
       {
         "number": 26,
-        "key": "modules.read_more"
+        "key": "positioning.one_liner"
       },
       {
         "number": 27,
-        "key": "modules.see_examples"
+        "key": "positioning.statement"
       },
       {
         "number": 28,
-        "key": "modules.read_more"
+        "key": "footer.description"
       },
       {
         "number": 29,
-        "key": "modules.see_examples"
+        "key": "footer.free_note"
       },
       {
         "number": 30,
-        "key": "modules.read_more"
+        "key": "footer.col.product"
       },
       {
         "number": 31,
-        "key": "modules.see_examples"
+        "key": "footer.product.modules"
       },
       {
         "number": 32,
-        "key": "modules.read_more"
+        "key": "footer.product.features"
       },
       {
         "number": 33,
-        "key": "modules.see_examples"
+        "key": "footer.product.showcase"
       },
       {
         "number": 34,
-        "key": "modules.read_more"
+        "key": "footer.product.apps"
       },
       {
         "number": 35,
-        "key": "modules.see_examples"
+        "key": "footer.product.pricing"
       },
       {
         "number": 36,
-        "key": "modules.read_more"
+        "key": "footer.col.resources"
       },
       {
         "number": 37,
-        "key": "modules.see_examples"
+        "key": "footer.resources.documentation"
       },
       {
         "number": 38,
-        "key": "modules.read_more"
+        "key": "footer.resources.news"
       },
       {
         "number": 39,
-        "key": "modules.see_examples"
+        "key": "footer.resources.community"
       },
       {
         "number": 40,
-        "key": "modules.read_more"
+        "key": "footer.col.company"
       },
       {
         "number": 41,
-        "key": "modules.see_examples"
+        "key": "footer.company.enterprise"
       },
       {
         "number": 42,
-        "key": "modules.read_more"
+        "key": "footer.company.contact"
       },
       {
         "number": 43,
-        "key": "modules.see_examples"
+        "key": "footer.company.github"
       },
       {
         "number": 44,
-        "key": "modules.read_more"
+        "key": "footer.col.legal"
       },
       {
         "number": 45,
-        "key": "modules.see_examples"
+        "key": "footer.legal.terms"
       },
       {
         "number": 46,
-        "key": "modules.read_more"
+        "key": "footer.legal.privacy"
       },
       {
         "number": 47,
-        "key": "modules.see_examples"
+        "key": "footer.legal.cookies"
       },
       {
         "number": 48,
-        "key": "modules.read_more"
+        "key": "footer.legal.gdpr"
       },
       {
         "number": 49,
-        "key": "modules.see_examples"
+        "key": "footer.legal.license"
       },
       {
         "number": 50,
-        "key": "modules.read_more"
+        "key": "footer.copyright"
       },
       {
         "number": 51,
-        "key": "modules.see_examples"
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "modules",
+    "description": "Modules -- browsable module grid",
+    "mode": "report",
+    "file": "report/modules.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "modules.kicker"
+      },
+      {
+        "number": 2,
+        "key": "modules.title"
+      },
+      {
+        "number": 3,
+        "key": "modules.subtitle"
+      },
+      {
+        "number": 4,
+        "key": "modules.search"
+      },
+      {
+        "number": 5,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 6,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 7,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 8,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 9,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 10,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 11,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 12,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 13,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 14,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 15,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 16,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 17,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 18,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 19,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 20,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 21,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 22,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 23,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 24,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 25,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 26,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 27,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 28,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 29,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 30,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 31,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 32,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 33,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 34,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 35,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 36,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 37,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 38,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 39,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 40,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 41,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 42,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 43,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 44,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 45,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 46,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 47,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 48,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 49,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 50,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 51,
+        "key": "modules.view_repo"
       },
       {
         "number": 52,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 53,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 54,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 55,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 56,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 57,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 58,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 59,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 60,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 61,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 62,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 63,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 64,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 65,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 66,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 67,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 68,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 69,
-        "key": "modules.see_examples"
+        "key": "modules.view_repo"
       },
       {
         "number": 70,
-        "key": "modules.read_more"
+        "key": "modules.view_docs"
       },
       {
         "number": 71,
-        "key": "modules.see_examples"
+        "key": "footer.description"
       },
       {
         "number": 72,
-        "key": "modules.read_more"
+        "key": "footer.free_note"
       },
       {
         "number": 73,
-        "key": "modules.see_examples"
+        "key": "footer.col.product"
       },
       {
         "number": 74,
-        "key": "modules.read_more"
+        "key": "footer.product.modules"
       },
       {
         "number": 75,
-        "key": "modules.see_examples"
+        "key": "footer.product.features"
+      },
+      {
+        "number": 76,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 77,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 78,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 79,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 80,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 81,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 82,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 83,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 84,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 85,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 86,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 87,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 88,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 89,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 90,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 91,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 92,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 93,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 94,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "integrations",
+    "description": "Integrations -- grounded @decaf-ts/integrations catalogue",
+    "mode": "report",
+    "file": "report/integrations.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "integrations.kicker"
+      },
+      {
+        "number": 2,
+        "key": "integrations.title"
+      },
+      {
+        "number": 3,
+        "key": "integrations.subtitle"
+      },
+      {
+        "number": 4,
+        "key": "integrations.jump"
+      },
+      {
+        "number": 5,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 6,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 7,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 8,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 9,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 10,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 11,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 12,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 13,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 14,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 15,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 16,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 17,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 18,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 19,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 20,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 21,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 22,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 23,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 24,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 25,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 26,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 27,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 28,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 29,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 30,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 31,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 32,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 33,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 34,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 35,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 36,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 37,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 38,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 39,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 40,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 41,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 42,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 43,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 44,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 45,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 46,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 47,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 48,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 49,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 50,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 51,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 52,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 53,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 54,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 55,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 56,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 57,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 58,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 59,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 60,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 61,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 62,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 63,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 64,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 65,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 66,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 67,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 68,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 69,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 70,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 71,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 72,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 73,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 74,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 75,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 76,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 77,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 78,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 79,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 80,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 81,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 82,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 83,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 84,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 85,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 86,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 87,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 88,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 89,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 90,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 91,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 92,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 93,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 94,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 95,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 96,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 97,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 98,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 99,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 100,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 101,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 102,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 103,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 104,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 105,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 106,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 107,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 108,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 109,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 110,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 111,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 112,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 113,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 114,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 115,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 116,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 117,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 118,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 119,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 120,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 121,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 122,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 123,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 124,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 125,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 126,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 127,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 128,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 129,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 130,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 131,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 132,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 133,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 134,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 135,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 136,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 137,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 138,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 139,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 140,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 141,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 142,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 143,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 144,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 145,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 146,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 147,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 148,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 149,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 150,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 151,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 152,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 153,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 154,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 155,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 156,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 157,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 158,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 159,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 160,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 161,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 162,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 163,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 164,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 165,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 166,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 167,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 168,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 169,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 170,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 171,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 172,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 173,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 174,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 175,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 176,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 177,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 178,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 179,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 180,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 181,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 182,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 183,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 184,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 185,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 186,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 187,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 188,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 189,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 190,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 191,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 192,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 193,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 194,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 195,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 196,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 197,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 198,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 199,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 200,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 201,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 202,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 203,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 204,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 205,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 206,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 207,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 208,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 209,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 210,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 211,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 212,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 213,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 214,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 215,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 216,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 217,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 218,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 219,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 220,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 221,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 222,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 223,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 224,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 225,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 226,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 227,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 228,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 229,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 230,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 231,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 232,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 233,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 234,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 235,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 236,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 237,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 238,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 239,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 240,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 241,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 242,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 243,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 244,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 245,
+        "key": "integrations.what_does"
+      },
+      {
+        "number": 246,
+        "key": "integrations.view_github"
+      },
+      {
+        "number": 247,
+        "key": "integrations.view_docs"
+      },
+      {
+        "number": 248,
+        "key": "integrations.gap_title"
+      },
+      {
+        "number": 249,
+        "key": "integrations.gap_title"
+      },
+      {
+        "number": 250,
+        "key": "integrations.gap_lead"
+      },
+      {
+        "number": 251,
+        "key": "footer.description"
+      },
+      {
+        "number": 252,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 253,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 254,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 255,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 256,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 257,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 258,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 259,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 260,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 261,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 262,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 263,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 264,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 265,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 266,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 267,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 268,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 269,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 270,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 271,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 272,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 273,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 274,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "module-detail",
+    "description": "Module detail (utils) -- module overview and API surface",
+    "mode": "report",
+    "file": "report/module-detail.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 2,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 3,
+        "key": "modules.read_more"
+      },
+      {
+        "number": 4,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 5,
+        "key": "modules.view_docs"
+      },
+      {
+        "number": 6,
+        "key": "modules.detail_main_apis"
+      },
+      {
+        "number": 7,
+        "key": "modules.detail_main_apis"
+      },
+      {
+        "number": 8,
+        "key": "modules.detail_main_apis_lead"
+      },
+      {
+        "number": 9,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 10,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 11,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 12,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 13,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 14,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 15,
+        "key": "modules.detail_exports"
+      },
+      {
+        "number": 16,
+        "key": "modules.detail_exports"
+      },
+      {
+        "number": 17,
+        "key": "modules.detail_exports_lead"
+      },
+      {
+        "number": 18,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 19,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 20,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 21,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 22,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 23,
+        "key": "modules.detail_what_does"
+      },
+      {
+        "number": 24,
+        "key": "footer.description"
+      },
+      {
+        "number": 25,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 26,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 27,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 28,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 29,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 30,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 31,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 32,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 33,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 34,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 35,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 36,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 37,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 38,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 39,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 40,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 41,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 42,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 43,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 44,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 45,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 46,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 47,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "module-detail-not-found",
+    "description": "Module detail -- unknown module renders the not-found state",
+    "mode": "report",
+    "file": "report/module-detail-not-found.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "not_found.description"
+      },
+      {
+        "number": 2,
+        "key": "not_found.cta"
+      },
+      {
+        "number": 3,
+        "key": "footer.description"
+      },
+      {
+        "number": 4,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 5,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 6,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 7,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 8,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 9,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 10,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 11,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 12,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 13,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 14,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 15,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 16,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 17,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 18,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 19,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 20,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 21,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 22,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 23,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 24,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 25,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 26,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "plugins",
+    "description": "Plugins -- plugin package catalogue",
+    "mode": "report",
+    "file": "report/plugins.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 2,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 3,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 4,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 5,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 6,
+        "key": "modules.view_repo"
+      },
+      {
+        "number": 7,
+        "key": "footer.description"
+      },
+      {
+        "number": 8,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 9,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 10,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 11,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 12,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 13,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 14,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 15,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 16,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 17,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 18,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 19,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 20,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 21,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 22,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 23,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 24,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 25,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 26,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 27,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 28,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 29,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 30,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "documentation",
+    "description": "Documentation hub -- module documentation index",
+    "mode": "report",
+    "file": "report/documentation.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "documentation.kicker"
+      },
+      {
+        "number": 2,
+        "key": "documentation.title"
+      },
+      {
+        "number": 3,
+        "key": "documentation.subtitle"
+      },
+      {
+        "number": 4,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 5,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 6,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 7,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 8,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 9,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 10,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 11,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 12,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 13,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 14,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 15,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 16,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 17,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 18,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 19,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 20,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 21,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 22,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 23,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 24,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 25,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 26,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 27,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 28,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 29,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 30,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 31,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 32,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 33,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 34,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 35,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 36,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 37,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 38,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 39,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 40,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 41,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 42,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 43,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 44,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 45,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 46,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 47,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 48,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 49,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 50,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 51,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 52,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 53,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 54,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 55,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 56,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 57,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 58,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 59,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 60,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 61,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 62,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 63,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 64,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 65,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 66,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 67,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 68,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 69,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 70,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 71,
+        "key": "cta.read_more"
+      },
+      {
+        "number": 72,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 73,
+        "key": "cta.read_more"
+      },
+      {
+        "number": 74,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 75,
+        "key": "cta.read_more"
       },
       {
         "number": 76,
@@ -1439,487 +2703,115 @@
       },
       {
         "number": 77,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 78,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 79,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 80,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 81,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 82,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 83,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 84,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 85,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 86,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 87,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 88,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 89,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 90,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 91,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 92,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 93,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 94,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 95,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 96,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 97,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 98,
         "key": "footer.copyright"
-      }
-    ]
-  },
-  {
-    "id": "tutorials",
-    "description": "Tutorials -- guided tutorial list",
-    "mode": "report",
-    "file": "report/tutorials.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "nav.modules"
       },
       {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
-        "key": "tutorials.default_hint"
-      },
-      {
-        "number": 9,
-        "key": "footer.description"
-      },
-      {
-        "number": 10,
-        "key": "footer.copyright"
-      }
-    ]
-  },
-  {
-    "id": "examples",
-    "description": "Examples -- code examples list",
-    "mode": "report",
-    "file": "report/examples.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "nav.modules"
-      },
-      {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
-        "key": "examples.default_hint"
-      },
-      {
-        "number": 9,
-        "key": "footer.description"
-      },
-      {
-        "number": 10,
-        "key": "footer.copyright"
-      }
-    ]
-  },
-  {
-    "id": "documentation",
-    "description": "Documentation hub -- round-2 documentation landing page",
-    "mode": "report",
-    "file": "report/documentation.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "nav.modules"
-      },
-      {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
-        "key": "documentation.title"
-      },
-      {
-        "number": 9,
-        "key": "documentation.subtitle"
-      },
-      {
-        "number": 10,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 11,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 12,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 13,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 14,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 15,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 16,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 17,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 18,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 19,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 20,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 21,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 22,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 23,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 24,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 25,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 26,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 27,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 28,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 29,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 30,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 31,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 32,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 33,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 34,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 35,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 36,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 37,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 38,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 39,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 40,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 41,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 42,
-        "key": "documentation.open_docs"
-      },
-      {
-        "number": 43,
-        "key": "footer.description"
-      },
-      {
-        "number": 44,
-        "key": "footer.copyright"
+        "number": 99,
+        "key": "footer.slogan_label"
       }
     ]
   },
   {
     "id": "showcase",
-    "description": "Showcase -- round-2 highlights grid",
+    "description": "Showcase -- highlights grid and live demos",
     "mode": "report",
     "file": "report/showcase.png",
     "numbering": [
       {
         "number": 1,
-        "key": "nav.modules"
+        "key": "showcase.kicker"
       },
       {
         "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
         "key": "showcase.title"
       },
       {
-        "number": 9,
+        "number": 3,
         "key": "showcase.subtitle"
-      },
-      {
-        "number": 10,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 11,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 12,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 13,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 14,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 15,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 16,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 17,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 18,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 19,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 20,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 21,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 22,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 23,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 24,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 25,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 26,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 27,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 28,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 29,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 30,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 31,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 32,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 33,
-        "key": "showcase.see_code"
-      },
-      {
-        "number": 34,
-        "key": "footer.description"
-      },
-      {
-        "number": 35,
-        "key": "footer.copyright"
-      }
-    ]
-  },
-  {
-    "id": "showcase-detail",
-    "description": "Showcase detail (extensible-decoration) -- highlight with live demo and code",
-    "mode": "report",
-    "file": "report/showcase-detail.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "showcase.modules_used"
-      },
-      {
-        "number": 2,
-        "key": "showcase.run_demo"
-      },
-      {
-        "number": 3,
-        "key": "showcase.see_code"
-      }
-    ]
-  },
-  {
-    "id": "showcase-detail-not-found",
-    "description": "Showcase detail -- unknown id renders the not-found state",
-    "mode": "report",
-    "file": "report/showcase-detail-not-found.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "showcase.not_found"
-      }
-    ]
-  },
-  {
-    "id": "apps",
-    "description": "Apps -- round-2 apps built with Decaf",
-    "mode": "report",
-    "file": "report/apps.png",
-    "numbering": [
-      {
-        "number": 1,
-        "key": "nav.modules"
-      },
-      {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
       },
       {
         "number": 4,
@@ -1927,51 +2819,447 @@
       },
       {
         "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
-        "key": "apps.title"
-      },
-      {
-        "number": 9,
-        "key": "apps.subtitle"
-      },
-      {
-        "number": 10,
-        "key": "apps.built_with"
-      },
-      {
-        "number": 11,
-        "key": "apps.visit"
-      },
-      {
-        "number": 12,
-        "key": "apps.view_code"
-      },
-      {
-        "number": 13,
-        "key": "apps.built_with"
-      },
-      {
-        "number": 14,
-        "key": "apps.view_code"
-      },
-      {
-        "number": 15,
         "key": "footer.description"
       },
       {
+        "number": 6,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 7,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 8,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 9,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 10,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 11,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 12,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 13,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 14,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 15,
+        "key": "footer.resources.news"
+      },
+      {
         "number": 16,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 17,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 18,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 19,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 20,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 21,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 22,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 23,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 24,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 25,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 26,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 27,
         "key": "footer.copyright"
+      },
+      {
+        "number": 28,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "user-stories",
+    "description": "User stories -- testimonials from Decaf teams",
+    "mode": "report",
+    "file": "report/user-stories.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "showcase.kicker"
+      },
+      {
+        "number": 2,
+        "key": "footer.description"
+      },
+      {
+        "number": 3,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 4,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 5,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 6,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 7,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 8,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 9,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 10,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 11,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 12,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 13,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 14,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 15,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 16,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 17,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 18,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 19,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 20,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 21,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 22,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 23,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 24,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 25,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "license",
+    "description": "License & access -- licensing and pricing",
+    "mode": "report",
+    "file": "report/license.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "footer.description"
+      },
+      {
+        "number": 2,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 3,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 4,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 5,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 6,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 7,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 8,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 9,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 10,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 11,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 12,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 13,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 14,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 15,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 16,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 17,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 18,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 19,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 20,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 21,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 22,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 23,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 24,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "enterprise",
+    "description": "Enterprise -- commercial offering",
+    "mode": "report",
+    "file": "report/enterprise.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "enterprise.kicker"
+      },
+      {
+        "number": 2,
+        "key": "enterprise.title"
+      },
+      {
+        "number": 3,
+        "key": "enterprise.subtitle"
+      },
+      {
+        "number": 4,
+        "key": "enterprise.value_title"
+      },
+      {
+        "number": 5,
+        "key": "enterprise.pilot_title"
+      },
+      {
+        "number": 6,
+        "key": "enterprise.pilot_description"
+      },
+      {
+        "number": 7,
+        "key": "enterprise.contact_title"
+      },
+      {
+        "number": 8,
+        "key": "enterprise.contact_description"
+      },
+      {
+        "number": 9,
+        "key": "footer.description"
+      },
+      {
+        "number": 10,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 11,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 12,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 13,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 14,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 15,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 16,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 17,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 18,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 19,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 20,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 21,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 22,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 23,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 24,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 25,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 26,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 27,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 28,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 29,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 30,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 31,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 32,
+        "key": "footer.slogan_label"
       }
     ]
   },
@@ -1983,47 +3271,231 @@
     "numbering": [
       {
         "number": 1,
-        "key": "nav.modules"
-      },
-      {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
         "key": "news.title"
       },
       {
-        "number": 9,
+        "number": 2,
+        "key": "news.title"
+      },
+      {
+        "number": 3,
         "key": "news.subtitle"
       },
       {
+        "number": 4,
+        "key": "news.view_release"
+      },
+      {
+        "number": 5,
+        "key": "news.view_release"
+      },
+      {
+        "number": 6,
+        "key": "news.view_release"
+      },
+      {
+        "number": 7,
+        "key": "news.view_release"
+      },
+      {
+        "number": 8,
+        "key": "news.view_release"
+      },
+      {
+        "number": 9,
+        "key": "news.view_release"
+      },
+      {
         "number": 10,
-        "key": "footer.description"
+        "key": "news.view_release"
       },
       {
         "number": 11,
+        "key": "news.view_release"
+      },
+      {
+        "number": 12,
+        "key": "news.view_release"
+      },
+      {
+        "number": 13,
+        "key": "news.view_release"
+      },
+      {
+        "number": 14,
+        "key": "news.view_release"
+      },
+      {
+        "number": 15,
+        "key": "news.view_release"
+      },
+      {
+        "number": 16,
+        "key": "news.view_release"
+      },
+      {
+        "number": 17,
+        "key": "news.view_release"
+      },
+      {
+        "number": 18,
+        "key": "news.view_release"
+      },
+      {
+        "number": 19,
+        "key": "news.view_release"
+      },
+      {
+        "number": 20,
+        "key": "news.view_release"
+      },
+      {
+        "number": 21,
+        "key": "news.view_release"
+      },
+      {
+        "number": 22,
+        "key": "news.view_release"
+      },
+      {
+        "number": 23,
+        "key": "news.view_release"
+      },
+      {
+        "number": 24,
+        "key": "news.view_release"
+      },
+      {
+        "number": 25,
+        "key": "news.view_release"
+      },
+      {
+        "number": 26,
+        "key": "news.view_release"
+      },
+      {
+        "number": 27,
+        "key": "news.view_release"
+      },
+      {
+        "number": 28,
+        "key": "news.view_release"
+      },
+      {
+        "number": 29,
+        "key": "news.view_release"
+      },
+      {
+        "number": 30,
+        "key": "news.view_release"
+      },
+      {
+        "number": 31,
+        "key": "news.view_release"
+      },
+      {
+        "number": 32,
+        "key": "news.view_release"
+      },
+      {
+        "number": 33,
+        "key": "news.view_release"
+      },
+      {
+        "number": 34,
+        "key": "footer.description"
+      },
+      {
+        "number": 35,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 36,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 37,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 38,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 39,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 40,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 41,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 42,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 43,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 44,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 45,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 46,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 47,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 48,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 49,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 50,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 51,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 52,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 53,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 54,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 55,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 56,
         "key": "footer.copyright"
+      },
+      {
+        "number": 57,
+        "key": "footer.slogan_label"
       }
     ]
   },
@@ -2035,127 +3507,547 @@
     "numbering": [
       {
         "number": 1,
-        "key": "nav.modules"
-      },
-      {
-        "number": 2,
-        "key": "nav.features"
-      },
-      {
-        "number": 3,
-        "key": "nav.documentation"
-      },
-      {
-        "number": 4,
-        "key": "nav.showcase"
-      },
-      {
-        "number": 5,
-        "key": "nav.apps"
-      },
-      {
-        "number": 6,
-        "key": "nav.community"
-      },
-      {
-        "number": 7,
-        "key": "cta.get_started"
-      },
-      {
-        "number": 8,
-        "key": "community.title"
-      },
-      {
-        "number": 9,
-        "key": "community.subtitle"
-      },
-      {
-        "number": 10,
         "key": "community.kicker"
       },
       {
-        "number": 11,
+        "number": 2,
+        "key": "community.title"
+      },
+      {
+        "number": 3,
+        "key": "community.subtitle"
+      },
+      {
+        "number": 4,
         "key": "community.discover"
       },
       {
-        "number": 12,
+        "number": 5,
         "key": "community.discover_subtitle"
       },
       {
-        "number": 13,
+        "number": 6,
         "key": "community.discord.title"
       },
       {
-        "number": 14,
+        "number": 7,
         "key": "community.discord.description"
       },
       {
-        "number": 15,
+        "number": 8,
         "key": "community.github.title"
       },
       {
-        "number": 16,
+        "number": 9,
         "key": "community.github.description"
       },
       {
-        "number": 17,
+        "number": 10,
         "key": "community.tutorials.title"
       },
       {
-        "number": 18,
+        "number": 11,
         "key": "community.tutorials.description"
       },
       {
-        "number": 19,
+        "number": 12,
         "key": "footer.description"
       },
       {
+        "number": 13,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 14,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 15,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 16,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 17,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 18,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 19,
+        "key": "footer.product.pricing"
+      },
+      {
         "number": 20,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 21,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 22,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 23,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 24,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 25,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 26,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 27,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 28,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 29,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 30,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 31,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 32,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 33,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 34,
         "key": "footer.copyright"
+      },
+      {
+        "number": 35,
+        "key": "footer.slogan_label"
       }
     ]
   },
   {
-    "id": "locale-menu",
-    "description": "Navigation locale menu -- open language popup",
+    "id": "apps",
+    "description": "Apps -- apps built with Decaf",
     "mode": "report",
-    "file": "report/locale-menu.png",
+    "file": "report/apps.png",
     "numbering": [
       {
         "number": 1,
-        "key": "nav.modules"
+        "key": "apps.kicker"
       },
       {
         "number": 2,
-        "key": "nav.features"
+        "key": "apps.title"
       },
       {
         "number": 3,
-        "key": "nav.documentation"
+        "key": "apps.subtitle"
       },
       {
         "number": 4,
-        "key": "nav.showcase"
+        "key": "apps.view_code"
       },
       {
         "number": 5,
-        "key": "nav.apps"
+        "key": "apps.view_code"
       },
       {
         "number": 6,
-        "key": "nav.community"
+        "key": "apps.view_code"
       },
       {
         "number": 7,
-        "key": "cta.get_started"
+        "key": "footer.description"
       },
       {
         "number": 8,
-        "key": "documentation.title"
+        "key": "footer.free_note"
       },
       {
         "number": 9,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 10,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 11,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 12,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 13,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 14,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 15,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 16,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 17,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 18,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 19,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 20,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 21,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 22,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 23,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 24,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 25,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 26,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 27,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 28,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 29,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 30,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "faq",
+    "description": "FAQ -- frequently asked questions",
+    "mode": "report",
+    "file": "report/faq.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "faq.kicker"
+      },
+      {
+        "number": 2,
+        "key": "faq.title"
+      },
+      {
+        "number": 3,
+        "key": "faq.description"
+      },
+      {
+        "number": 4,
+        "key": "footer.description"
+      },
+      {
+        "number": 5,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 6,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 7,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 8,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 9,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 10,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 11,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 12,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 13,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 14,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 15,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 16,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 17,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 18,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 19,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 20,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 21,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 22,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 23,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 24,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 25,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 26,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 27,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "not-found",
+    "description": "Wildcard 404 -- unmatched route renders the not-found page",
+    "mode": "report",
+    "file": "report/not-found.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "not_found.title"
+      },
+      {
+        "number": 2,
+        "key": "not_found.description"
+      },
+      {
+        "number": 3,
+        "key": "not_found.cta"
+      },
+      {
+        "number": 4,
+        "key": "footer.description"
+      },
+      {
+        "number": 5,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 6,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 7,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 8,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 9,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 10,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 11,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 12,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 13,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 14,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 15,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 16,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 17,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 18,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 19,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 20,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 21,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 22,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 23,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 24,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 25,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 26,
+        "key": "footer.copyright"
+      },
+      {
+        "number": 27,
+        "key": "footer.slogan_label"
+      }
+    ]
+  },
+  {
+    "id": "locale-toggle",
+    "description": "Navigation EN/PT language toggle -- PT active",
+    "mode": "report",
+    "file": "report/locale-toggle.png",
+    "numbering": [
+      {
+        "number": 1,
+        "key": "documentation.kicker"
+      },
+      {
+        "number": 2,
+        "key": "documentation.title"
+      },
+      {
+        "number": 3,
         "key": "documentation.subtitle"
+      },
+      {
+        "number": 4,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 5,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 6,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 7,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 8,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 9,
+        "key": "documentation.repo"
       },
       {
         "number": 10,
@@ -2163,7 +4055,7 @@
       },
       {
         "number": 11,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 12,
@@ -2171,7 +4063,7 @@
       },
       {
         "number": 13,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 14,
@@ -2179,7 +4071,7 @@
       },
       {
         "number": 15,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 16,
@@ -2187,7 +4079,7 @@
       },
       {
         "number": 17,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 18,
@@ -2195,7 +4087,7 @@
       },
       {
         "number": 19,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 20,
@@ -2203,7 +4095,7 @@
       },
       {
         "number": 21,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 22,
@@ -2211,7 +4103,7 @@
       },
       {
         "number": 23,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 24,
@@ -2219,7 +4111,7 @@
       },
       {
         "number": 25,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 26,
@@ -2227,7 +4119,7 @@
       },
       {
         "number": 27,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 28,
@@ -2235,7 +4127,7 @@
       },
       {
         "number": 29,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 30,
@@ -2243,7 +4135,7 @@
       },
       {
         "number": 31,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 32,
@@ -2251,7 +4143,7 @@
       },
       {
         "number": 33,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 34,
@@ -2259,7 +4151,7 @@
       },
       {
         "number": 35,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 36,
@@ -2267,7 +4159,7 @@
       },
       {
         "number": 37,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 38,
@@ -2275,7 +4167,7 @@
       },
       {
         "number": 39,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 40,
@@ -2283,7 +4175,7 @@
       },
       {
         "number": 41,
-        "key": "documentation.open_docs"
+        "key": "documentation.repo"
       },
       {
         "number": 42,
@@ -2291,11 +4183,231 @@
       },
       {
         "number": 43,
-        "key": "footer.description"
+        "key": "documentation.repo"
       },
       {
         "number": 44,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 45,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 46,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 47,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 48,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 49,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 50,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 51,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 52,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 53,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 54,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 55,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 56,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 57,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 58,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 59,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 60,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 61,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 62,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 63,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 64,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 65,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 66,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 67,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 68,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 69,
+        "key": "documentation.repo"
+      },
+      {
+        "number": 70,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 71,
+        "key": "cta.read_more"
+      },
+      {
+        "number": 72,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 73,
+        "key": "cta.read_more"
+      },
+      {
+        "number": 74,
+        "key": "documentation.open_docs"
+      },
+      {
+        "number": 75,
+        "key": "cta.read_more"
+      },
+      {
+        "number": 76,
+        "key": "footer.description"
+      },
+      {
+        "number": 77,
+        "key": "footer.free_note"
+      },
+      {
+        "number": 78,
+        "key": "footer.col.product"
+      },
+      {
+        "number": 79,
+        "key": "footer.product.modules"
+      },
+      {
+        "number": 80,
+        "key": "footer.product.features"
+      },
+      {
+        "number": 81,
+        "key": "footer.product.showcase"
+      },
+      {
+        "number": 82,
+        "key": "footer.product.apps"
+      },
+      {
+        "number": 83,
+        "key": "footer.product.pricing"
+      },
+      {
+        "number": 84,
+        "key": "footer.col.resources"
+      },
+      {
+        "number": 85,
+        "key": "footer.resources.documentation"
+      },
+      {
+        "number": 86,
+        "key": "footer.resources.news"
+      },
+      {
+        "number": 87,
+        "key": "footer.resources.community"
+      },
+      {
+        "number": 88,
+        "key": "footer.col.company"
+      },
+      {
+        "number": 89,
+        "key": "footer.company.enterprise"
+      },
+      {
+        "number": 90,
+        "key": "footer.company.contact"
+      },
+      {
+        "number": 91,
+        "key": "footer.company.github"
+      },
+      {
+        "number": 92,
+        "key": "footer.col.legal"
+      },
+      {
+        "number": 93,
+        "key": "footer.legal.terms"
+      },
+      {
+        "number": 94,
+        "key": "footer.legal.privacy"
+      },
+      {
+        "number": 95,
+        "key": "footer.legal.cookies"
+      },
+      {
+        "number": 96,
+        "key": "footer.legal.gdpr"
+      },
+      {
+        "number": 97,
+        "key": "footer.legal.license"
+      },
+      {
+        "number": 98,
         "key": "footer.copyright"
+      },
+      {
+        "number": 99,
+        "key": "footer.slogan_label"
       }
     ]
   }
